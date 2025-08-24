@@ -1,0 +1,14 @@
+name: 'Hopeforthebest'
+on:
+ push:
+  branches:
+     - main
+     - 'mona/octocat'
+     - 'releases/**'
+jobs:
+  myfirstjob:
+    name: 'cloud engineer'
+    runs-on: nikita
+    steps: 
+      - name: Print a greeting
+        run: echo 'print helloworld'
